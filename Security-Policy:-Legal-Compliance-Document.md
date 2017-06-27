@@ -38,7 +38,7 @@ Education records do not include:
 - Employment records when employment is not connected to student.  
 - Medical and health records used only for the treatment of the student.  
 - Alumni records which do not relate to or contain information which can identify a person as student.  
-- Sole possession records <a href="#footnote1" id="footnote1ref"><sup>1</sup></a>.  .   
+- Sole possession records <a href="#footnote1" id="footnote1ref"><sup>1</sup></a>.    
 
 ## Legitimate Access to Student’s Education Records  
 Providing access to student’s educational records to entities other than the student is out of the scope of our project. Although, this section would briefly explain about what can accessed from categorized as “personally identifiable information” from a student’s education records.  
