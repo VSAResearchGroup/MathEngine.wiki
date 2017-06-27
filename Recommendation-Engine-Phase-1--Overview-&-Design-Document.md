@@ -7,9 +7,9 @@ There can be various combinations of courses for which credits can be transferre
 
 Besides having (i) various combinations of CTs, and (ii) an unknown number of permissible academic routes for a CT; (iii) different academic routes can have common precincts within them, and hence, solving such a problem requires involvement of complex human understanding. We try to solve this problem by dividing the whole project in different phases out of which we are going to discuss only the phase #1 here.  
 
-> Phase #1: In this phase, we try to enumerate all the possible combinations of academic paths which can be transferred towards a degree program.  
-> Phase #2: In this phase, we try to generate viable academic plans by feeding all the possible combinations of academic paths to an artificial engine which forms the crux of this project.  
-> Phase #1: In this phase, we try to fine tune and secure the whole process being automated by VSA.  
+ **Phase #1** : In this phase, we try to enumerate all the possible combinations of academic paths which can be transferred towards a degree program.  
+ **Phase #2** : In this phase, we try to generate viable academic plans by feeding all the possible combinations of academic paths to an artificial engine which forms the crux of this project.  
+ **Phase #1** : In this phase, we try to fine tune and secure the whole process being automated by VSA.  
 
 ## Expected Outcome:  
 To take an input from the end-user containing a list of all the possible courses which can be transferred for qualifying a degree program and determine all the possible academic routes for all the courses fed as input with the following features: 
