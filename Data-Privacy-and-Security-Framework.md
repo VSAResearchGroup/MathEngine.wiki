@@ -3,13 +3,13 @@ VSA handles sensitive and confidential data of students which can allow the onlo
 
 # 3 Key Points  
 While handling, the data residing at rest or in transition, within, to, or from VSA, the following three aspects must be taken into consideration, as the key pillars for the data-security policy:  
-1. Sensitivity of Data  
+1. **Sensitivity of Data**  
 Sensitive data encompasses a wide range of information and may include SSNs, student enrollment number, student ID, date-of-birth, religious or similar beliefs, criminal offences, etc.  
 
-2. Accessibility of Data  
+2. **Accessibility of Data**  
 The ability of authorizing an individual or a group of individuals, or an information system to handle and use the VSA data.  
 
-3. Volume of Data  
+3. **Volume of Data**  
 Large number of students enroll from community colleges to university degree programs. Each of such student’s record generates large amount of interrelated confidential and personally identifiable information. It must be always kept into consideration that VSA would be handling vast amounts of such information and this information must be handled with due care and diligence.  
 
 # What can be Vulnerable?  
@@ -29,9 +29,9 @@ Other than direct declassification, educational records can also be susceptible 
 Educational records can be manipulated in various ways to identify a student from a group of people, which otherwise, may be not be possible to achieve with segregated and isolated pieces of information. This may leave the student vulnerable to various attacks.  
 
 The following sections will encapsulate data manipulations which may lead to conclusive results about individual/group of students. These activities can be categorized under two categories:  
-1. Quantitative data manipulations  
+1. **Quantitative data manipulations**  
 Quantitative data manipulations include construction of combinations and permutations of various pieces of data, or, data as a whole, in order to generate inferences.  
-2. Qualitative data manipulations  
+2. **Qualitative data manipulations**  
 Qualitative data manipulations account for the demographics, purpose and other similar features for or according to which the data has been collected. Qualitative data manipulations usually account for data-privacy concerns.  
 
 ## Quantitative Data Manipulations  
