@@ -40,7 +40,7 @@ For example, in fig. 1, node D4 spawns two children nodes, D5 and X1, both of wh
 
 ## Calculating various Academic Routes:  
 
-Based upon the maximum number of intermediary child nodes, various unique academic routes can be calculated between each starting and AIM courses, by using the vector of augmented data. The total number of columns in augmented vectors of each AIM course node and their corresponding values represent the total number of unique routes and their corresponding distance to the starting courses. Backtracking can be done from the `AIM courses to the starting course by following these steps:  
+Based upon the maximum number of intermediary child nodes, various unique academic routes can be calculated between each starting and AIM courses, by using the vector of augmented data. The total number of columns in augmented vectors of each AIM course node and their corresponding values represent the total number of unique routes and their corresponding distance to the starting courses. Backtracking can be done from the AIM courses to the starting course by following these steps:  
 
 1. Select the right most column of the augmented vector attached with this node, which has a non-negative value and changes its value to 0.  
 2. Select the edge of the graph which corresponds to the augmented distance selected in the previous step.  
