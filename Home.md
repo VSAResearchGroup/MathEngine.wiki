@@ -1,10 +1,10 @@
 # Welcome to the MathEngine wiki!    
   
-# Abstract    
+## Abstract    
 This document captures the outline for the mathematical engine, responsible for translating the pre-requisite networks into degree-plan pools. Each degree plan pool will contain n-number of degree-plans, based upon the constraints implied by the linear-equations used in the mathematical engine. These constraints would be fed by the students based upon their availability, course requirements, degree goals, and so on. The mathematical engine is based upon a bunch of linear inequalities, and trigonometric theorems, which uses the user constraints as the input to solve the intersection points of these linear equations. Various intersection points of these equations enclose the search space (containing all the courses) and filter out courses according to a students requirements. Future versions of the mathematical engine can also be used to do big data analysis on academic data collected from various educational institutions and disclose hidden trends of society.    
   
 
-# 0.1	Introduction  
+## 0.1	Introduction  
 Despite of technological advances, well-established activities in the field of education and training are primarily untouched by the impact of technology. A number of these well-established tasks are being carried out with human effort, redundantly, because of laxity of well-defined rules and procedures that are put into completing these tasks. The range of such tasks vary from student advising to career counseling. Such complex activities heavily depend upon heterogeneous information and unpredictable human-information interactions. Although, such tasks can be well-accomplished with the help of modern paradigms of computing such as artificial intelligence, but they also require formatted patterns of well-defined data to be fed as input.   
 
 In this project, we are trying to automate the student advising for community colleges. Despite of the wide disparity between financial liability for pursuing university-level degree and that for college-level degree, a large number of students move forward towards pursuing a baccalaureate/graduate level degree from a university, after obtaining an associates degree from a community college. In order to do so in a financially viable way, students tend to fulfill a certain number of particular type of curricular credits at the community college and transfer them to their respective universities. This way, students cover all the required courses while also cutting the costs incurred towards their degree. These credits are also required for fulfilling the admission criteria towards the desired degree programs.   
@@ -13,21 +13,21 @@ In order to facilitate for the same along with catering a greater student turnou
 
 The Virtual Student Advisor (VSA) project meritoriously attempts to address this unique situation with an effort to minimize human intervention at a scalable level.  
 
-# 0.2	Problem Statement  
+## 0.2	Problem Statement  
 In order to provide for advising services, advisors are required to understand the course stipulations that are required to be fulfilled by the students before obtaining admission in that course at a university level. These course requirements are then translated into target courses and pre-requisite credits by the advisor. Target courses define the various courses which are required to be studied by the student at the community college in order to fulfill the admission requirements. Pre-requisite credits define the minimum total number of credits required by the students to obtain admission at a university level course. The pre-requisite credits are usually tightly coupled with the target courses and they get transferred to the university once the student obtains the admission.   
 
 In order to fulfill both of these requirements, academic advisors provide a list of prerequisite courses for each quarter that are required to be completed by the student before he/she can study the target courses. Most of these courses are prerequisites to each other and they also contribute towards credits earned by the students. In order to do so, academic advisors take into consideration various constraints such as availability of student throughout the week, budgetary constraints governed by the students financial conditions, availability of courses at different times of year, schedule of different courses, students employability conditions and pertaining restrictions, along with other real-life limitations and restraints.   
 
 As a result of the advisory process, students obtain an academic plan that defines various courses that are suggested to be studied by the student in order to achieve his/her academic targets. These plans are not static and can be subject to a change whenever student experiences a change in any of his/her socio-economic factors.  
 
-# 0.3	Proposed Framework for Virtual Student Advisor  
+## 0.3	Proposed Framework for Virtual Student Advisor  
 In this project, we propose an independent recommendation engine to provide on-demand advising services to the host institution. The proposed recommendation engine would be integrated into the existing technological infrastructure of the host institution. The primary goal of this project is to establish provide a platform for seamless and intelligent student advising service which can be customized to the needs of different educational institutions of different sizes.   
 
 VSA is being developed using two different approaches, concurrently. These two approaches include, the conventional method of using backtracking algorithms for determining different academic possible paths that can be taken by a student, and the other approach where we are developing a mathematical model of the problem statement and deploy a set of linear inequalities to find possible solutions. In this report, we shall focus on the second approach towards realizing Virtual Student Advisor which involves modelling the target courses, students constraints, and academic restraints, as a set of definite linear-inequalities.  
 
 These inequalities can be applied over the search-space comprising of different courses available in a college. When these inequalities are solved, their points of intersection bound the plane of search-space. This trimmed down plane of search-space lists all the courses which can be taken by the student while preserving the various academic or socio-economic constraints.  
 
-## 0.3.1	End-User Constraints & Environmental Factors  
+### 0.3.1	End-User Constraints & Environmental Factors  
 Creating an academic plan involves analysis complex real-life constraints related to the student. These constraints cannot be decided once for all, but the academic plans are required to be revised repeatedly whenever these constraints change. Sometimes, academic plans may require a revision if these constraints change in the middle of a quarter. For example, if a student was working fulltime when he started the community college program, he or she can attend to college as a part-time student, taking fewer courses, and will have lesser number of credits available for them to take; whereas if the student converts his/her employability status to part-time, he/she may be able to enroll themselves as a full-time student and be able to cover more number of courses in less time. Hence, in the first case, the student might take longer time to finish their degree than that in the first case. Thus, it would not only affect the credits distribution but also the budget and financial aid available at the disposal of the student.   
 
 Since such constraints are governed by various real-life socio-economic factors, they may not be levied from the students side only but they can also be imposed by the institution itself, or may just be an effect of current setting of these factors. Therefore, while modeling VSA recommendation engine mathematically, we do not focus on these factors, rather we shortlisted the constraints to focus upon and formulated them into mathematical linear-equations. We considered the following constraints for creating the mathematical recommendation engine for the Virtual Student Advisor:  
@@ -51,7 +51,7 @@ If two or more courses have a clash of time at which they are scheduled but both
 
 These constraints have been modelled into a set of linear inequalities which work together to bound the search space of courses offered at a community college, organize these courses into academic plans and make recommendations. In the following section, we will have a look at the design overview, description of various components and salient features of the Virtual Student Advisor.  
 
-# 0.4	Architecture Overview  
+## 0.4	Architecture Overview  
 Automation in the fields of education and training has not been made approachable in common practices yet. A major factor which impedes this goal is towards establishing an artificially intelligent computation capability for such purposes is a challenging task. This research would facilitate a variety of colleges and the students with a tool which would enable them to realize their academic goals, securely.   
 
 The mathematical engine is designed as a monolithic procedure executed by a combination of Octave scripts in a sequential manner. These scripts form the mathematical logic to perform linear optimization over a search space of academic courses, related to each other by prerequisite/co-requisite relationship. Each script forms a single component of the mathematical engine and works as a filter which prunes out portions of the input course prerequisite network, if it doesn’t satisfy desired user-constraints. The reduced course network delivered by each mathematical script is fed as input to the next script in sequence.   
@@ -61,7 +61,7 @@ The filtrate/reduced search space of prerequisite courses, generated from the fi
 Figure 1: VSA System Overview  
 illustrates the functional overview of the VSA framework, and its interaction with the student, and the advisor, the based on the various constraints. At the conceptual view, VSA works as a black box for both stakeholders, the advisor, and the students. Various constraints are fed by the student to the VSA recommendation engine, where it preprocesses the recommendations and manipulates the courses taken from the college databases to generate the suggestive academic plans. These plans are then reviewed by both, the advisors, and the student before being adopted by the student. If the recommendations are required to be changed, the recommendation engine is fed with the desired feedback.  
 
-## 0.4.1	Components  
+### 0.4.1	Components  
 The proposed mathematical engine is comprised of total 10 distinct components, comprising of 9 functional components, knitted into 1 master process that runs every time the recommendation engine is invoked and runs these 9 components in the appropriate order. These components are principally responsible for handling distinct user and environmental constraints. Out of the 9 functional components, 5 components are the primary components which have been modeled as the mathematical linear-equations. The remaining 4 functional components provide auxiliary services to these 5 primary components. By and large the 9 components can be delineated as a separate module by itself as the following:  
 
 ### Skim module  
@@ -137,17 +137,17 @@ The Clash Detection - Plan Creation module generates the draft-set of plans by d
 
 In the following sections, we will discuss about the implementational details of these components, their input-output specifications, and their syntactical specifications.  
 
-# 0.5	Technologies Used  
+## 0.5	Technologies Used  
 
-## 0.5.1	Linear Programming  
+### 0.5.1	Linear Programming  
 The research problem is similar to general vehicle route optimization problems where combinatorial optimization and integer programming is utilized to minimize the total route cost, based upon various parameters. Our research problem involves three basic steps: creation of course prerequisite network, validation and verification of course prerequisites, and filteration/reduction of course prerequisite network based upon user-constraints.   
 
 Linear programming is a mathematical technique used in the field of operational research for maximizing or minimizing the yield of linear equations of several variables, such as cost. In our case, various user-constraints can be formulated in the form of linear equations to represent a cost function. For example, credits and credit hours can be set in a linear equation such that the student gains maximum credits by attending to the least number of credit hours. Another advantage which we gain by using linear programming is that various cost functions can reflect student-specific or course-specific trends, over a period of time. These trends can me further used to machine learn our research problem and provide better results in future research. These trends may also reveal societal progression and socioeconomic factors which can be used to better automate the whole problem.  
 
-## 0.5.2	Tools Used  
+### 0.5.2	Tools Used  
 The proposed recommendation engine for VSA uses 2 primary technologies, GNU Octave and JSON. GNU Octave is an open-source implementation of MATLAB, both being the programming languages intended for scientific computing. Using GNU octave provides two distinct advantages, first, being able to research and deploy the developed solution without the inhibition of license agreement; and second, that Octave is a light-weight interpreter-based language which can be easily implemented over different computing environments. JSON (JavaScript Object Notation) is also a light-weight data-interchange format which is easily readable and writeable by humans. This allows us to feed large sizes of standardized data to the recommendation engine easily.  
 
-## 0.5.3	Salient Features  
+### 0.5.3	Salient Features  
 VSA needs to be designed such that it can be secure, robust, scalable, and adaptable to any future changes made to the educational system. In the following subsections, we will consider the design overview, component descriptions, and salient features of the VSA recommendation engine. VSA mathematical recommendation engine has been curated to take care of the present needs of the educational system and compute capacity while keeping in consideration the need for catering future advancements and altercations. The proposed recommendation engine has been developed with the following salient features.  
 
 > - Security  
@@ -170,10 +170,10 @@ Since, curation of academic plans is not a one-time activity but rather a dynami
 > - Efficiency  
 The proposed recommendation engine takes the advantage of being based upon a light-weight interpreter which minimizes both, the memory footprints, and the computation load. Interpreter based design also allows for adopting the parallelized computation approach with less implementational restraints.  
 
-## 0.6	Implementation  
+### 0.6	Implementation  
 The data structures and function specifications of the scripts created in GNU Octave are dissimilar to those of commonly used programming languages. GNU Octave allows for dynamic creation of heterogenous struct constructs, dynamic addition to the struct constructs, and on-the-fly change in the structure of struct constructs. Another advantage of using GNU Octave is that it allows multiple returns from a single function.  
 
-## 0.6.1	Construct Specifications: Common Data Structures  
+### 0.6.1	Construct Specifications: Common Data Structures  
 The proposed recommendation engine uses primarily 3 different types of data structures to realize this project:  
 
 > - reqNetArray  
@@ -266,7 +266,7 @@ It is a structure of scalar quantities which are encapsulated within 5 layers an
   
 In the following subsections, well discuss the algorithms for each module, input and output specifications for each module.  
 
-## 0.6.2	Skim module  
+### 0.6.2	Skim module  
 **Code Snippet**   
 ```c  
 struct skim (targets,reqNet)  
@@ -295,7 +295,7 @@ struct skim (targets,reqNet)
 **Input and Output specification**   
 Skim module takes 2 parameters as input - array of target course codes as strings, and reqNet. It also yields reqNet type struct as a return.  
 
-## 0.6.3 Year Filter module  
+### 0.6.3 Year Filter module  
 **Code Snippet**   
 ```c  
 struct yearFilter (reqNet, year)  
@@ -314,7 +314,7 @@ struct yearFilter (reqNet, year)
 **Input and Output specification**   
 Year Filter module takes 2 parameters as input - integer representing year of the students degree, and reqNet. It also yields reqNet type struct as a return.  
 
-## 0.6.4 Schedule Matching module  
+### 0.6.4 Schedule Matching module  
 **Code Snippet**   
 ```c  
 struct scheduleMatching (reqNet, studentDays)  
@@ -332,7 +332,7 @@ struct scheduleMatching (reqNet, studentDays)
 **Input and Output specification**   
 Schedule Matching module takes 2 parameters as input - reqNet, and array of students available days as integers [1-7] . It also yields reqNet type struct as a return.  
 
-## 0.6.5 Multiple-Pair Time Filter module  
+### 0.6.5 Multiple-Pair Time Filter module  
 **Code Snippet**   
 ```c  
 struct timeFilter_multiPair (reqNet, studentTimes)  
@@ -358,7 +358,7 @@ struct timeFilter_multiPair (reqNet, studentTimes)
 **Input and Output specification**   
 Multiple-Pair Time Filter module takes 2 parameters as input - reqNet, and array of students available times as pairs of integers [24 hour clock] . It also yields reqNet type struct as a return.  
 
-## 0.6.6 Course-Status Updation module  
+### 0.6.6 Course-Status Updation module  
 **Code Snippet**   
 ```c  
 struct courseStatusUpdation(reqNet)  
@@ -377,7 +377,7 @@ struct courseStatusUpdation(reqNet)
 **Input and Output specification**   
 Course-Status Updation module takes only 1 parameter as input - reqNet, and yields reqNet type struct as a return.  
 
-## 0.6.7 Clash Detection - Plan Creation module  
+### 0.6.7 Clash Detection - Plan Creation module  
 **Code Snippet**   
 ```c  
 struct clashDetection_planCreation (reqNet)  
@@ -402,7 +402,7 @@ struct clashDetection_planCreation (reqNet)
 **Input and Output specification**   
 Clash Detection - Plan Creation module takes only 1 parameter as input reqNet, but yields 2 or more plans in a reqNetArray type struct as a return.  
 
-## 0.6.8 Multi - Plan Prerequisites module  
+### 0.6.8 Multi - Plan Prerequisites module  
 **Code Snippet**   
 ```c  
 struct prerequisites_multiPlans (reqNetArray)  
@@ -432,7 +432,7 @@ struct prerequisites_multiPlans (reqNetArray)
 **Input and Output specification**   
 Multi - Plan Prerequisites module takes only 1 parameter as input - reqNetArray, and yields reqNetArray type struct as a return.  
 
-## 0.6.9	Quarter - Budget Distribution module  
+### 0.6.9	Quarter - Budget Distribution module  
 **Code Snippet**   
 ```c  
 struct quarter_budgetDistribution(reqNetArray)  
@@ -461,13 +461,13 @@ struct quarter_budgetDistribution(reqNetArray)
 **Input and Output specification**   
 Quarter - Budget Distribution module takes only 1 parameter as input - reqNetArray, and yields reqNetArray type struct as a return.  
 
-## 0.7	Dataset  
+### 0.7	Dataset  
 To test the scalability and reliability of virtual student advisor, we took sample of course prerequisite network for math courses, and generated mock up course prerequisite network containing upto “largestPossibleCourseNumber (lpcb)” courses. The math engine achieves this using the script, ”mockDataset.m”, which can generate random course numbers, assign them to random year and quarter schedules, and allocate different class timing for different days in each quarter. We can also randomly assign upto 10 courses as prerequisites for a course, where courses with higher course-number can only have courses with lower coursenumbers as the prerequisites.   
 
 The implementation details for the ”mockDataset.m” script are described in the following subsection.  
 
-## 0.7.1	Code Snippet: mockDataset  
-The mock up data generation script uses randList nElements(list), a custom function which takes a list as an input and generates a subset of the input list with its elements in random sequence. In the following code snippet, we pass an anonymous list of numbers, i.e. 1:lpcb, as input to the randList nElements function, to generate list of random course-numbers below lpcb. For each course in this list, we generate random list of quarters in which the course would be available. We feed the list 1:4 in the randList nElements function to generate the quarters list. Similarly, for each quarter, we generate a random list of number of days, among 7 days of week. Last, we generate random list of starttimes for each day of each course and add a two hour gap to generate the end time. Here, time is represented by an integer which is denoted by number of minutes modulus 1# 0. In other words, if the time is 1500 hours (3 pm), number of minutes past the start of the day would be 1380, and the integer value will be 1380 modulus 10, i.e. 138.  
+### 0.7.1	Code Snippet: mockDataset  
+The mock up data generation script uses randList nElements(list), a custom function which takes a list as an input and generates a subset of the input list with its elements in random sequence. In the following code snippet, we pass an anonymous list of numbers, i.e. 1:lpcb, as input to the randList nElements function, to generate list of random course-numbers below lpcb. For each course in this list, we generate random list of quarters in which the course would be available. We feed the list 1:4 in the randList nElements function to generate the quarters list. Similarly, for each quarter, we generate a random list of number of days, among 7 days of week. Last, we generate random list of starttimes for each day of each course and add a two hour gap to generate the end time. Here, time is represented by an integer which is denoted by number of minutes modulus 1## 0. In other words, if the time is 1500 hours (3 pm), number of minutes past the start of the day would be 1380, and the integer value will be 1380 modulus 10, i.e. 138.  
 ```matlab  
 function [retval] = mockDataset(lpcb)  
 	% lpcb = largestPossibleCourseNumber  
@@ -593,12 +593,12 @@ The mock data generator requires an integer value, “largestPossibleCourseNumbe
 }  
 ```    
 
-# 0.8	Conclusion  
+## 0.8	Conclusion  
 
-## 0.8.1	Results  
+### 0.8.1	Results  
 In this report, we presented the prototype for the project - Virtual Student Advisor which helps students to choose amongst the best possible academic routes to transition from community colleges into the university-based desired degree programs. The prototype mathematical recommendation engine not only takes into consideration the academic prerequisites such as the core courses or the number credits required, but also considers the qualitative and socioeconomic factors about the students such as the time of his/her class, whether he/she can pay for their courses chosen or the course load needs to be spread across a longer time duration, and generates academic plans for them.  
 
-## 0.8.2	Future Work  
+### 0.8.2	Future Work  
 In future, the Virtual Student Advisor can be improved in the following dimensions:  
 
 > - Machine-learning based VSA  
