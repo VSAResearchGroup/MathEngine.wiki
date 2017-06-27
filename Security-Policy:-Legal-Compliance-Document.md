@@ -38,9 +38,7 @@ Education records do not include:
 - Employment records when employment is not connected to student.  
 - Medical and health records used only for the treatment of the student.  
 - Alumni records which do not relate to or contain information which can identify a person as student.  
-- Sole possession records[^1].   
-
-[1]: The term “sole possession records” may refer to memory aids and reference tools as used by the students. Any information derived directly from the student or records that can be used to make decisions about a student cannot be categorized under the category of “sole possession records”.  
+- Sole possession records <a href="#footnote1" id="footnote1ref"><sup>1</sup></a>.  .   
 
 ## Legitimate Access to Student’s Education Records  
 Providing access to student’s educational records to entities other than the student is out of the scope of our project. Although, this section would briefly explain about what can accessed from categorized as “personally identifiable information” from a student’s education records.  
@@ -89,3 +87,5 @@ For the next phase of my study, I shall be reviewing on the following points:
 4. C. (Association), A. A. of C. Registrars, and A. Officers, Privacy and the handling of student information in the electronic networked environments of colleges and universities. CAUSE, 1997.  
 5. “Resolution on Student Educational Data Privacy and Security.” [Available Online](http://www.ncte.org/positions/statements/student-privacy).  
 6. J. L. Grama, Understanding information security and privacy in postsecondary education data systems. Washington, DC: EDUCAUSE, 2016.  
+
+<a id="footnote1" href="#footnote1ref"><sup>1</sup></a> The term “sole possession records” may refer to memory aids and reference tools as used by the students. Any information derived directly from the student or records that can be used to make decisions about a student cannot be categorized under the category of “sole possession records”.  
