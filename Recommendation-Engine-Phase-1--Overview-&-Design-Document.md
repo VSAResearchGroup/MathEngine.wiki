@@ -22,17 +22,17 @@ To take an input from the end-user containing a list of all the possible courses
 In the proposed approach, we create a directed graph of the CTs and their prerequisites. The algorithm uses custom backtracking technique to construct various academic routes within this graph.  
 
 ## Creation of Graph:  
-> - We first create a graph of all courses which form the prerequisite for a set of CTs. The prerequisite courses come at the top of the graph and CTs lie at the bottom of the graph. Each course forms a node of the graph and the “is a prerequisite to” relation forms the edge between this course and its successive course.  
+1. We first create a graph of all courses which form the prerequisite for a set of CTs. The prerequisite courses come at the top of the graph and CTs lie at the bottom of the graph. Each course forms a node of the graph and the “is a prerequisite to” relation forms the edge between this course and its successive course.  
 
-> - Each node is augmented with a vector of integer type with length, say n. The length ‘n’ for a node denotes the number of ways the node can be reached from an (any) starting-point (base-courses), i.e. opposite to the direction of the edges pointing towards the node.  
+2. Each node is augmented with a vector of integer type with length, say n. The length ‘n’ for a node denotes the number of ways the node can be reached from an (any) starting-point (base-courses), i.e. opposite to the direction of the edges pointing towards the node.  
 
-> > - If we create two child branches from a parent node, both the children nodes inherit a copy of this vector, in the same sequence as its parent.  
+> - If we create two child branches from a parent node, both the children nodes inherit a copy of this vector, in the same sequence as its parent.  
 
-> > - Otherwise, if two graph nodes direct towards the child node, the child node inherits vector of augmented data from both the parents, one by one. Each parent’s vector is appended to the child node, from left to right in sequence.  
+> - Otherwise, if two graph nodes direct towards the child node, the child node inherits vector of augmented data from both the parents, one by one. Each parent’s vector is appended to the child node, from left to right in sequence.  
 
-> - The values for each column of the vector denotes the distance of the node from the starting-point courses corresponding to that column, i.e. number of intermediate courses required to be taken as prerequisites.  
+3. The values for each column of the vector denotes the distance of the node from the starting-point courses corresponding to that column, i.e. number of intermediate courses required to be taken as prerequisites.  
 
-> > - With each inheritance, the corresponding values within the augmented  vector are updated by the distance represented by the respective child-parent edge of the graph.  
+> - With each inheritance, the corresponding values within the augmented  vector are updated by the distance represented by the respective child-parent edge of the graph.  
 
 ![Sample Course Relation Graph](https://github.com/VSAResearchGroup/MathEngine/wiki/media/RecommEngineDesignDoc_SampleCourseNet.jpg)   
 
@@ -40,7 +40,7 @@ For example, in fig. 1, node D4 spawns two children nodes, D5 and X1, both of wh
 
 ## Calculating various Academic Routes:  
 
-Based upon the maximum number of intermediary child nodes, various unique academic routes can be calculated between each starting and `AIM courses, by using the vector of augmented data. The total number of columns in augmented vectors of each `AIM course node and their corresponding values represent the total number of unique routes and their corresponding distance to the starting courses. Backtracking can be done from the `AIM courses to the starting course by following these steps:  
+Based upon the maximum number of intermediary child nodes, various unique academic routes can be calculated between each starting and AIM courses, by using the vector of augmented data. The total number of columns in augmented vectors of each AIM course node and their corresponding values represent the total number of unique routes and their corresponding distance to the starting courses. Backtracking can be done from the `AIM courses to the starting course by following these steps:  
 
 1. Select the right most column of the augmented vector attached with this node, which has a non-negative value and changes its value to 0.  
 2. Select the edge of the graph which corresponds to the augmented distance selected in the previous step.  
