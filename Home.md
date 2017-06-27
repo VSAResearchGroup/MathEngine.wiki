@@ -72,7 +72,7 @@ The year filter takes care of the Highest level course available constraint and 
 
 The Year Filter module is one of the 5 primary components which is mathematically modelled as:  
 
-![Year Filter Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ1.jpg)	(1)   
+![Year Filter Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ1.jpg)	{1}   
 
 If the value of this linear-equation yields true, the high-level course under inspection is not legibly available for the student to study.  
 
@@ -81,7 +81,7 @@ The schedule matching module is responsible for determining if the courses inten
 
 Schedule Matching module is also a primary component and can be mathematically modelled as:  
 
-![Schedule Matching Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ2.jpg)	(2)  
+![Schedule Matching Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ2.jpg)	{2}  
 
 If the equation yields true, the days of tuition for the course under inspection are matching with the days of availability of the student.  
 
@@ -89,9 +89,9 @@ If the equation yields true, the days of tuition for the course under inspection
 This module is responsible for handling the second half of the Day - Time availability constraint, which deals with mapping the time availability of the student with the schedules timings of eligible courses. Both, the availability of the students, and the course-conduct timings could be offered at different timings in the same week. This module maps all the corresponding times from each set-of available time-slots, defined by start-time/end-time pairs, and hence, called the Multiple-Pair Time Filter module.   
 
 The Multiple-Pair Time Filter module is also modelled mathematically into the following 3 equations:  
-![Multiple-Pair Time Filter Equation1](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ3.jpg)	(3)  
-![Multiple-Pair Time Filter Equation2](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ4.jpg)	(4)  
-![Multiple-Pair Time Filter Equation3](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ5.jpg)	(5)   
+![Multiple-Pair Time Filter Equation1](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ3.jpg)	{3}  
+![Multiple-Pair Time Filter Equation2](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ4.jpg)	{4}  
+![Multiple-Pair Time Filter Equation3](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ5.jpg)	{5}   
 
 The inspected course matches students availability if all the three equations yield true.  
 
@@ -100,14 +100,14 @@ While generating the academic plans, courses are updated as taken or nottaken in
 
 ### Clash Detection - Plan Creation module  
 This module handles Course Clashes constraint and creates two set of plans if the recommendation engine encounters a clash between the timing of two courses. Each of the newly generated plans contains one of the clashed - courses, being devoid of the other clashed course and its dependencies. The Clash Detection Plan Creation module is also responsible for generating different permutations of courses to create different plans for a set of target courses. Clash detection is a primary component which can be modelled as the following:  
-![Clash Detection - Plan Creation Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ6.jpg)	(6)  
+![Clash Detection - Plan Creation Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ6.jpg)	{6}  
 If the above linear inequality holds true for corresponding days of Course A and Course B, then both, course A and course B can be taken in the same quarter.  
 
 ### Multi - Plan Prerequisites module  
 The Multi - Plan Prerequisites module is responsible for ensuring if the student has already covered all the pre-requisite courses for the course under inspection by the recommendation engine. If the dependencies for the intended course are not resolved by this module, the course is not added to the curated plan. This module is capable of checking for dependencies for a course in all the plans being created by the recommendation engine, parallelly; and hence, the name Multi Plan Prerequisites module.   
 
 This module is also a primary component which can be depicted mathematically as following: For 3 courses A, B, and C, if B and C are direct or indirect pre-requisites to A, assign them 3 coefficients such that these coefficients form the sides of a triangle. Hence,  
-![Multi - Plan Prerequisites Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ7.jpg)	(7)   
+![Multi - Plan Prerequisites Equation](https://github.com/VSAResearchGroup/MathEngine/wiki/media/HomeSpec_equ7.jpg)	{7}   
 
 If the linear inequality holds true, then only then, courses B, and C are the prerequisites to course A.  
 
