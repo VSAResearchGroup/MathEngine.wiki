@@ -44,30 +44,30 @@ Education records do not include:
 
 ## Legitimate Access to Student’s Education Records  
 Providing access to student’s educational records to entities other than the student is out of the scope of our project. Although, this section would briefly explain about what can accessed from categorized as “personally identifiable information” from a student’s education records.  
-> - Authorized employees and officials who have legitimate educational interest in student records for performing their duties.  
-> - Schools or universities where student seeks to/is enroll.  
-> - Accrediting organizations.  
-> - Organizations doing certain studies for or on behalf of the University.  
-> - Parents of the dependent student.  
-> - Certain government officials of the U.S. Department of Education, Comptroller General, U.S. Attorney General.  
-> - Information about a crime or violence or criminal information about the student to the appropriate university police or authorized government officials.  
-> - In case the student has not requested that his or her information be withheld.  
-> - Approved 3rd party contractors or service providers assisting University.  
+- Authorized employees and officials who have legitimate educational interest in student records for performing their duties.  
+- Schools or universities where student seeks to/is enroll.  
+- Accrediting organizations.  
+- Organizations doing certain studies for or on behalf of the University.  
+- Parents of the dependent student.  
+- Certain government officials of the U.S. Department of Education, Comptroller General, U.S. Attorney General.  
+- Information about a crime or violence or criminal information about the student to the appropriate university police or authorized government officials.  
+- In case the student has not requested that his or her information be withheld.  
+- Approved 3rd party contractors or service providers assisting University.  
 
 
 ## Privacy Concerns and Importance of Privacy
 With the explosion of internet and the ease of storing, manipulating and retrieving data in this digital age, privacy concerns have risen as one of the big challenges of this digital era. When it is required to handle educational data, the accountability and responsibility for maintaining privacy emerges out as a priority.  
 
 Privacy forms a foundation of the intellectual freedom in education. The following factors may be considered towards critical to the growth of students:  
-> - The ability to express their ideas freely and honestly in their expression.  
-> - Conditions must allow them to thrive and explore without fear.  
-> - The educational environment must be devoid of stigmatization so as to facilitate the aforementioned activities, without the student bothering about the consequences for participating and expressing his or her ideas.  
-> - Our project concentrates at a phase where the student is undergoing transition, pressure and intellectual and emotional growth at the same time.   Coming out of a protected environment might make them feel unfamiliar with the new territory.  
-> - Although, this is the time for exploration and establishing an identity, both intellectually and independently.  
-> - Privacy helps in establishing foundation for self-governance and autonomy.  
-> - Empowered with the tools and utilities of privacy laws and policies, the students attain an ability to control and release their information at their will.  
-> - Without these artifacts, students can become more vulnerable to the risks, assumptions, influence and power of others.  
-> - Eventually, they may also get hurt economically, educationally, socially, or psychologically by the means of information theft or misrepresentation of information.  
+- The ability to express their ideas freely and honestly in their expression.  
+- Conditions must allow them to thrive and explore without fear.  
+- The educational environment must be devoid of stigmatization so as to facilitate the aforementioned activities, without the student bothering about the consequences for participating and expressing his or her ideas.  
+- Our project concentrates at a phase where the student is undergoing transition, pressure and intellectual and emotional growth at the same time.   Coming out of a protected environment might make them feel unfamiliar with the new territory.  
+- Although, this is the time for exploration and establishing an identity, both intellectually and independently.  
+- Privacy helps in establishing foundation for self-governance and autonomy.  
+- Empowered with the tools and utilities of privacy laws and policies, the students attain an ability to control and release their information at their will.  
+- Without these artifacts, students can become more vulnerable to the risks, assumptions, influence and power of others.  
+- Eventually, they may also get hurt economically, educationally, socially, or psychologically by the means of information theft or misrepresentation of information.  
 
 Hence, privacy becomes an important device for students until they attain autonomy and experience to make decisions about their actions and stand responsible for the consequences.  
 
