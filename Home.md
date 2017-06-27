@@ -1,6 +1,4 @@
 # Welcome to the MathEngine wiki!    
-  
-## Abstract    
 This document captures the outline for the mathematical engine, responsible for translating the pre-requisite networks into degree-plan pools. Each degree plan pool will contain n-number of degree-plans, based upon the constraints implied by the linear-equations used in the mathematical engine. These constraints would be fed by the students based upon their availability, course requirements, degree goals, and so on. The mathematical engine is based upon a bunch of linear inequalities, and trigonometric theorems, which uses the user constraints as the input to solve the intersection points of these linear equations. Various intersection points of these equations enclose the search space (containing all the courses) and filter out courses according to a students requirements. Future versions of the mathematical engine can also be used to do big data analysis on academic data collected from various educational institutions and disclose hidden trends of society.    
   
 
