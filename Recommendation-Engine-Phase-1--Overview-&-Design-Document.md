@@ -1,7 +1,7 @@
 # Recommendation Engine Design Document
 
 ## Problem Statement:  
-The Virtual Student Advisor (VSA) is a project AIMs to help students to choose amongst the best possible academic routes to transition from community college to the desired degree program and reduce the amount of human efforts being put by academicians towards helping students chart the right academic routes.  
+The Virtual Student Advisor (VSA) is a project aims to help students to choose amongst the best possible academic routes to transition from community college to the desired degree program and reduce the amount of human efforts being put by academicians towards helping students chart the right academic routes.  
 
 There can be various combinations of courses for which credits can be transferred by a student to fulfill the requirements of degree program. Let us call these course as CT. Each CT is preceded by its prerequisite course and that course may be preceded by its prerequisite courses. Hence, for a student to qualify a CT, a student may have to study a chain of courses. Two or more course chains may qualify as permissible for one CT.  
 
@@ -47,7 +47,7 @@ Based upon the maximum number of intermediary child nodes, various unique academ
 3. Move in the opposite direction of the directed edge and reach the parent node.  
 4. Repeat the process till all the columns within the edge vector change their distances into a 0 value and create corresponding chains of course paths.  
 
-For example, `AIM2 course would have 4 unique academic routes:  
+For example, AIM2 course would have 4 unique academic routes:  
 `AIM2 – X2 – X1 – B4 – B3 – B2 – A2`.  
 `AIM2 – X2 – X1 – C1 – B1 – A1`.  
 `AIM2 – X2 – X1 – D4 – D3 – C3 – C2 – A2`.  
