@@ -1,0 +1,1 @@
+# Thorough study of Law Conformance and Legal Requirements
