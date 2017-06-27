@@ -1,7 +1,7 @@
 # Recommendation Engine Design Document
 
 ## Problem Statement:  
-The Virtual Student Advisor (VSA) is a project `AIMs to help students to choose amongst the best possible academic routes to transition from community college to the desired degree program and reduce the amount of human efforts being put by academicians towards helping students chart the right academic routes.  
+The Virtual Student Advisor (VSA) is a project AIMs to help students to choose amongst the best possible academic routes to transition from community college to the desired degree program and reduce the amount of human efforts being put by academicians towards helping students chart the right academic routes.  
 
 There can be various combinations of courses for which credits can be transferred by a student to fulfill the requirements of degree program. Let us call these course as CT. Each CT is preceded by its prerequisite course and that course may be preceded by its prerequisite courses. Hence, for a student to qualify a CT, a student may have to study a chain of courses. Two or more course chains may qualify as permissible for one CT.  
 
